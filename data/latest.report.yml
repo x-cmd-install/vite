@@ -2,33 +2,33 @@ about:
   description: "Next generation frontend tooling. It's fast!"
   license: MIT
   homepage: http://vite.dev
-  head: 7ef42b1
+  head: c126c33
   archived: false
   latestVersion: "v8.4.1"
   latestRelease: "v8.4.1"
   latestPrerelease: "v8.4.0-beta.2"
-  collectedAt: 2026-12-02T22:54:47Z
+  collectedAt: 2026-12-04T03:16:48Z
 timeline:
   created: 2020-04-21
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 2026-12-02
   lastRelease: 2026-12-02
   lastPrerelease: 2026-11-25
 popularity:
-  star: 84312
-  watcher: 595
-  fork: 9506
+  star: 84358
+  watcher: 596
+  fork: 9530
   release: 748
   contributor: 1363
-  pullRequest: 9678
-  issue: 8968
+  pullRequest: 9694
+  issue: 8969
 language:
-  TypeScript: 3094434
-  JavaScript: 315428
+  TypeScript: 3095149
+  JavaScript: 315493
   HTML: 153882
   CSS: 82926
   Vue: 6450
-  Svelte: 5784
+  Svelte: 5931
   SCSS: 3659
   Less: 1782
   Stylus: 531
@@ -37,71 +37,71 @@ language:
   Pug: 165
   Sass: 140
   Astro: 114
-totalBytes: 3665932
+totalBytes: 3666859
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 15
     mergedPR: 112
-    openPR: 81
+    openPR: 88
     closedIssue: 21
-    openIssue: 29
-    commit: 129
+    openIssue: 27
+    commit: 131
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 27
-    mergedPR: 249
-    openPR: 131
-    closedIssue: 59
-    openIssue: 59
-    commit: 257
+    mergedPR: 247
+    openPR: 142
+    closedIssue: 58
+    openIssue: 58
+    commit: 259
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 32
-    mergedPR: 323
-    openPR: 154
-    closedIssue: 93
+    mergedPR: 325
+    openPR: 164
+    closedIssue: 95
     openIssue: 67
-    commit: 336
+    commit: 338
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 55
     mergedPR: 659
-    openPR: 216
-    closedIssue: 226
-    openIssue: 103
-    commit: 681
+    openPR: 222
+    closedIssue: 225
+    openIssue: 102
+    commit: 683
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 100
-    mergedPR: 1180
-    openPR: 266
+    mergedPR: 1171
+    openPR: 273
     closedIssue: 559
     openIssue: 153
-    commit: 1221
+    commit: 1223
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 100
-    mergedPR: 2040
-    openPR: 290
-    closedIssue: 1195
-    openIssue: 248
+    mergedPR: 2041
+    openPR: 297
+    closedIssue: 1188
+    openIssue: 247
     commit: 2623
 total:
   release: 748
-  mergedPR: 7019
-  openPR: 335
-  closedIssue: 8454
+  mergedPR: 7021
+  openPR: 342
+  closedIssue: 8455
   openIssue: 514
-  commit: 9996
+  commit: 9998
 ---
 path: /home/runner/.x-repo/github.com/vitejs/vite
-collectedAt: 2026-12-02T22:54:59Z
+collectedAt: 2026-12-04T03:17:00Z
 loc:
   TypeScript:
-    code: 86244
-    comments: 8442
-    blanks: 8617
+    code: 86259
+    comments: 8443
+    blanks: 8620
     files: 609
   Yaml:
     code: 11231
@@ -109,10 +109,10 @@ loc:
     blanks: 2995
     files: 4
   JavaScript:
-    code: 10139
+    code: 10141
     comments: 641
-    blanks: 1243
-    files: 1059
+    blanks: 1244
+    files: 1060
   Json:
     code: 4669
     comments: 0
@@ -144,10 +144,10 @@ loc:
     blanks: 31
     files: 9
   Svelte:
-    code: 174
+    code: 179
     comments: 0
-    blanks: 10
-    files: 6
+    blanks: 11
+    files: 7
   Sass:
     code: 167
     comments: 2
@@ -199,10 +199,10 @@ loc:
     blanks: 0
     files: 10
 total:
-  code: 124787
-  comments: 24242
-  blanks: 20247
-  files: 2774
+  code: 124811
+  comments: 24243
+  blanks: 20252
+  files: 2776
 ---
 date: "2026-11-23"
 repo:
@@ -320,4 +320,4 @@ checks:
     details:
       - 'Info: all commits (29) are checked with a SAST tool'
 ---
-{"id":465770066,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOD1jqbs4bwxZS","tag_name":"v8.4.1","target_commitish":"eab6b3bb96c1bbfb22a0a6ba166a92998e52d537","name":"v8.4.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-02T03:19:41Z","updated_at":"2026-12-02T03:21:59Z","published_at":"2026-12-02T03:21:59Z","assets":[],"body":"### Features\n\n* **css:** declare style module sizes to Rolldown ([#24230](https://github.com/vitejs/vite/issues/24230)) ([b7462b4](https://github.com/vitejs/vite/commit/b7462b45d30e0059334324febcc4ff01d7ccd190))\n* **types:** expose `ResolvedEnvironmentOptions` ([#24285](https://github.com/vitejs/vite/issues/24285)) ([e0954f2](https://github.com/vitejs/vite/commit/e0954f2a6aa2c93562e53f84df5b9838d23ceb3d))\n\n### Bug Fixes\n\n* **deps:** update @polka/compression to 1.0.0-next.28 ([#24267](https://github.com/vitejs/vite/issues/24267)) ([14c7399](https://github.com/vitejs/vite/commit/14c73999a67cf498c028ef169f3f5345ddb4ec6c))\n* **deps:** update all non-major dependencies ([#24252](https://github.com/vitejs/vite/issues/24252)) ([781d558](https://github.com/vitejs/vite/commit/781d55843e9a51d324a844b66c6e485d14a9a22c))\n* **deps:** update rolldown-related dependencies ([#24191](https://github.com/vitejs/vite/issues/24191)) ([bd60bef](https://github.com/vitejs/vite/commit/bd60bef4932adf497c477fcb208f30fbcb58dc69))\n* **dev:** set `external: false` by default for `this.resolve` ([#24246](https://github.com/vitejs/vite/issues/24246)) ([a19c577](https://github.com/vitejs/vite/commit/a19c5779496c953a14c2631333ce6342c65323c2))\n* fallback to non-wasm es-module-lexer if wasm simd is not available ([#24234](https://github.com/vitejs/vite/issues/24234)) ([fe22a73](https://github.com/vitejs/vite/commit/fe22a738265a85ca063572b4159a4d4b7c2c125b))\n* merge environment level configs properly in `mergeConfig` ([#24229](https://github.com/vitejs/vite/issues/24229)) ([10889fa](https://github.com/vitejs/vite/commit/10889fad8973de24900212c2c487de433aa66763))\n* treat `bun` as a runtime builtin, not a node builtin ([#24228](https://github.com/vitejs/vite/issues/24228)) ([6761388](https://github.com/vitejs/vite/commit/6761388d0d19d2389ad13470053f1915649b833f))\n\n### Performance Improvements\n\n* **build:** avoid the descriptor round-trip when injecting the `ssr` flag ([#24239](https://github.com/vitejs/vite/issues/24239)) ([181a3a7](https://github.com/vitejs/vite/commit/181a3a747347a22ceb30491b38e9f58ea26a5efc))\n\n### Miscellaneous Chores\n\n* follow up on es-module-lexer wasm SIMD fallback ([#24271](https://github.com/vitejs/vite/issues/24271)) ([b0fee68](https://github.com/vitejs/vite/commit/b0fee6802283b2d06e700103f41d68635ec2a29a))\n* remove stale notes about unsupported rolldown options ([#24253](https://github.com/vitejs/vite/issues/24253)) ([1738d4f](https://github.com/vitejs/vite/commit/1738d4fe7a34e242202d35d51c79a981bde896b0))\n\n### Code Refactoring\n\n* **dev:** options for hooks always exist ([#24257](https://github.com/vitejs/vite/issues/24257)) ([19d86c3](https://github.com/vitejs/vite/commit/19d86c3ce630949e2db456cced912d61a35f2ec8))\n* **utils:** replace find with some ([#24220](https://github.com/vitejs/vite/issues/24220)) ([f6c7ba4](https://github.com/vitejs/vite/commit/f6c7ba4286439727aac6d00fdb4d3c923b3e0fbc))\n\n### Tests\n\n* close environment properly after tests ([#24260](https://github.com/vitejs/vite/issues/24260)) ([3e902cf](https://github.com/vitejs/vite/commit/3e902cfaf7eb4788c1878efbc95dc05c661e776e))\n\n### Build System\n\n* remove dead and redundant externals from build config ([#24249](https://github.com/vitejs/vite/issues/24249)) ([3df5295](https://github.com/vitejs/vite/commit/3df52958e7fb8f60b54981a56e0e7e2aa87a8ea0))\n","reactions":{"total_count":17,"+1":8,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":5,"rocket":4,"eyes":0}}
+{"id":465770066,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOD1jqbs4bwxZS","tag_name":"v8.4.1","target_commitish":"eab6b3bb96c1bbfb22a0a6ba166a92998e52d537","name":"v8.4.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-02T03:19:41Z","updated_at":"2026-12-02T03:21:59Z","published_at":"2026-12-02T03:21:59Z","assets":[],"body":"### Features\n\n* **css:** declare style module sizes to Rolldown ([#24230](https://github.com/vitejs/vite/issues/24230)) ([b7462b4](https://github.com/vitejs/vite/commit/b7462b45d30e0059334324febcc4ff01d7ccd190))\n* **types:** expose `ResolvedEnvironmentOptions` ([#24285](https://github.com/vitejs/vite/issues/24285)) ([e0954f2](https://github.com/vitejs/vite/commit/e0954f2a6aa2c93562e53f84df5b9838d23ceb3d))\n\n### Bug Fixes\n\n* **deps:** update @polka/compression to 1.0.0-next.28 ([#24267](https://github.com/vitejs/vite/issues/24267)) ([14c7399](https://github.com/vitejs/vite/commit/14c73999a67cf498c028ef169f3f5345ddb4ec6c))\n* **deps:** update all non-major dependencies ([#24252](https://github.com/vitejs/vite/issues/24252)) ([781d558](https://github.com/vitejs/vite/commit/781d55843e9a51d324a844b66c6e485d14a9a22c))\n* **deps:** update rolldown-related dependencies ([#24191](https://github.com/vitejs/vite/issues/24191)) ([bd60bef](https://github.com/vitejs/vite/commit/bd60bef4932adf497c477fcb208f30fbcb58dc69))\n* **dev:** set `external: false` by default for `this.resolve` ([#24246](https://github.com/vitejs/vite/issues/24246)) ([a19c577](https://github.com/vitejs/vite/commit/a19c5779496c953a14c2631333ce6342c65323c2))\n* fallback to non-wasm es-module-lexer if wasm simd is not available ([#24234](https://github.com/vitejs/vite/issues/24234)) ([fe22a73](https://github.com/vitejs/vite/commit/fe22a738265a85ca063572b4159a4d4b7c2c125b))\n* merge environment level configs properly in `mergeConfig` ([#24229](https://github.com/vitejs/vite/issues/24229)) ([10889fa](https://github.com/vitejs/vite/commit/10889fad8973de24900212c2c487de433aa66763))\n* treat `bun` as a runtime builtin, not a node builtin ([#24228](https://github.com/vitejs/vite/issues/24228)) ([6761388](https://github.com/vitejs/vite/commit/6761388d0d19d2389ad13470053f1915649b833f))\n\n### Performance Improvements\n\n* **build:** avoid the descriptor round-trip when injecting the `ssr` flag ([#24239](https://github.com/vitejs/vite/issues/24239)) ([181a3a7](https://github.com/vitejs/vite/commit/181a3a747347a22ceb30491b38e9f58ea26a5efc))\n\n### Miscellaneous Chores\n\n* follow up on es-module-lexer wasm SIMD fallback ([#24271](https://github.com/vitejs/vite/issues/24271)) ([b0fee68](https://github.com/vitejs/vite/commit/b0fee6802283b2d06e700103f41d68635ec2a29a))\n* remove stale notes about unsupported rolldown options ([#24253](https://github.com/vitejs/vite/issues/24253)) ([1738d4f](https://github.com/vitejs/vite/commit/1738d4fe7a34e242202d35d51c79a981bde896b0))\n\n### Code Refactoring\n\n* **dev:** options for hooks always exist ([#24257](https://github.com/vitejs/vite/issues/24257)) ([19d86c3](https://github.com/vitejs/vite/commit/19d86c3ce630949e2db456cced912d61a35f2ec8))\n* **utils:** replace find with some ([#24220](https://github.com/vitejs/vite/issues/24220)) ([f6c7ba4](https://github.com/vitejs/vite/commit/f6c7ba4286439727aac6d00fdb4d3c923b3e0fbc))\n\n### Tests\n\n* close environment properly after tests ([#24260](https://github.com/vitejs/vite/issues/24260)) ([3e902cf](https://github.com/vitejs/vite/commit/3e902cfaf7eb4788c1878efbc95dc05c661e776e))\n\n### Build System\n\n* remove dead and redundant externals from build config ([#24249](https://github.com/vitejs/vite/issues/24249)) ([3df5295](https://github.com/vitejs/vite/commit/3df52958e7fb8f60b54981a56e0e7e2aa87a8ea0))\n","reactions":{"total_count":19,"+1":10,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":5,"rocket":4,"eyes":0}}
