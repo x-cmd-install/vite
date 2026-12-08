@@ -14,13 +14,13 @@ x install vite
 
 ## Code insight
 
-Total: **122,805** lines of code across **2298** files in the top 5 languages.
+Total: **122,964** lines of code across **2301** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 86,259 | 8,443 | 8,620 | 609 |
-| Yaml | 11,231 | 14 | 2,995 | 4 |
-| JavaScript | 10,141 | 641 | 1,244 | 1060 |
+| TypeScript | 86,403 | 8,438 | 8,600 | 609 |
+| Yaml | 11,234 | 14 | 3,003 | 4 |
+| JavaScript | 10,153 | 641 | 1,247 | 1063 |
 | Json | 4,669 | 0 | 30 | 413 |
 | Css | 4,526 | 21 | 590 | 212 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v8.4.1` (2026-12-02)
-- **Last commit**: 2026-12-03
+- **Latest**: `v8.4.2` (2026-12-08)
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 84,456 · **Forks**: 9,620 · **Open issues**: 8,973 · **Contributors**: 1,363
+- **Stars**: 84,532 · **Forks**: 9,647 · **Open issues**: 8,976 · **Contributors**: 1,363
 
 ## Totals (cumulative)
 
-- **Releases**: 748 · **Merged PRs**: 7021 · **Open PRs**: 344 · **Closed issues**: 8471 · **Open issues**: 502 · **Commits**: 9998
+- **Releases**: 749 · **Merged PRs**: 7036 · **Open PRs**: 348 · **Closed issues**: 8472 · **Open issues**: 504 · **Commits**: 10013
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 12 | 106 | 86 | 17 | 30 | 78 |
-| last60d | 2026-10-07 | 22 | 226 | 145 | 52 | 62 | 220 |
-| 90d | 2026-09-07 | 32 | 318 | 165 | 93 | 70 | 321 |
-| last180d | 2026-06-09 | 55 | 653 | 222 | 222 | 103 | 663 |
-| 360d | 2025-12-11 | 100 | 1169 | 275 | 561 | 153 | 1206 |
-| last720d | 2024-12-16 | 100 | 2035 | 299 | 1191 | 245 | 2623 |
+| 30d | 2026-11-08 | 13 | 114 | 89 | 16 | 30 | 107 |
+| last60d | 2026-10-09 | 22 | 222 | 146 | 52 | 62 | 270 |
+| 90d | 2026-09-09 | 32 | 332 | 169 | 91 | 72 | 394 |
+| last180d | 2026-06-11 | 56 | 666 | 223 | 220 | 104 | 796 |
+| 360d | 2025-12-13 | 100 | 1178 | 279 | 559 | 153 | 1448 |
+| last720d | 2024-12-18 | 100 | 2039 | 303 | 1183 | 243 | 2628 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for vite lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:21:51Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:04:54Z._
