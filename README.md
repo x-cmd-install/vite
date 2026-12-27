@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 85,048 · **Forks**: 9,344 · **Open issues**: 9,002 · **Contributors**: 1,375
+- **Stars**: 85,073 · **Forks**: 9,349 · **Open issues**: 9,002 · **Contributors**: 1,375
 
 ## Totals (cumulative)
 
-- **Releases**: 761 · **Merged PRs**: 7151 · **Open PRs**: 374 · **Closed issues**: 8498 · **Open issues**: 504 · **Commits**: 10125
+- **Releases**: 761 · **Merged PRs**: 7151 · **Open PRs**: 372 · **Closed issues**: 8498 · **Open issues**: 504 · **Commits**: 10125
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 16 | 138 | 86 | 21 | 30 | 179 |
-| last60d | 2026-10-27 | 30 | 253 | 144 | 53 | 55 | 327 |
-| 90d | 2026-09-27 | 41 | 394 | 185 | 86 | 78 | 492 |
-| last180d | 2026-06-29 | 62 | 713 | 245 | 216 | 107 | 877 |
-| 360d | 2025-12-31 | 100 | 1265 | 304 | 564 | 157 | 1562 |
-| last720d | 2025-01-05 | 100 | 2121 | 326 | 1160 | 245 | 2703 |
+| 30d | 2026-11-27 | 14 | 135 | 83 | 19 | 30 | 151 |
+| last60d | 2026-10-28 | 28 | 252 | 139 | 49 | 55 | 317 |
+| 90d | 2026-09-28 | 41 | 388 | 183 | 86 | 78 | 455 |
+| last180d | 2026-06-30 | 62 | 701 | 243 | 213 | 107 | 820 |
+| 360d | 2026-01-01 | 100 | 1264 | 302 | 564 | 157 | 1547 |
+| last720d | 2025-01-06 | 100 | 2118 | 324 | 1156 | 245 | 2703 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for vite lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:48:30Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:29:45Z._
