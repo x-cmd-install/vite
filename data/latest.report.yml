@@ -7,7 +7,7 @@ about:
   latestVersion: "v8.5.0-beta.0"
   latestRelease: "v8.4.6"
   latestPrerelease: "v8.5.0-beta.0"
-  collectedAt: 2027-01-01T07:44:58Z
+  collectedAt: 2027-01-02T07:18:15Z
 timeline:
   created: 2020-04-21
   lastCommit: 2026-12-25
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-24
   lastPrerelease: 2026-12-24
 popularity:
-  star: 85202
+  star: 85225
   watcher: 646
-  fork: 9358
+  fork: 9372
   release: 761
   contributor: 1375
-  pullRequest: 9980
-  issue: 9006
+  pullRequest: 9994
+  issue: 9009
 language:
   TypeScript: 3407496
   JavaScript: 329558
@@ -41,63 +41,63 @@ language:
 totalBytes: 4002960
 recent:
   last30d:
-    since: 2026-12-02
-    release: 14
-    mergedPR: 113
-    openPR: 100
+    since: 2026-12-03
+    release: 13
+    mergedPR: 107
+    openPR: 105
     closedIssue: 16
-    openIssue: 31
+    openIssue: 33
     commit: 151
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 28
     mergedPR: 238
-    openPR: 160
-    closedIssue: 44
-    openIssue: 53
+    openPR: 170
+    closedIssue: 43
+    openIssue: 55
     commit: 317
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 40
-    mergedPR: 378
-    openPR: 207
-    closedIssue: 84
-    openIssue: 79
+    mergedPR: 376
+    openPR: 217
+    closedIssue: 83
+    openIssue: 82
     commit: 455
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 58
-    mergedPR: 687
-    openPR: 270
-    closedIssue: 206
-    openIssue: 110
+    mergedPR: 676
+    openPR: 279
+    closedIssue: 205
+    openIssue: 112
     commit: 820
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
-    mergedPR: 1259
-    openPR: 328
+    mergedPR: 1255
+    openPR: 338
     closedIssue: 564
-    openIssue: 161
+    openIssue: 164
     commit: 1547
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
-    mergedPR: 2112
-    openPR: 351
-    closedIssue: 1145
-    openIssue: 248
+    mergedPR: 2110
+    openPR: 361
+    closedIssue: 1140
+    openIssue: 251
     commit: 2694
 total:
   release: 761
   mergedPR: 7151
-  openPR: 399
+  openPR: 409
   closedIssue: 8498
-  openIssue: 508
+  openIssue: 511
   commit: 10125
 ---
 path: /home/runner/.x-repo/github.com/vitejs/vite
-collectedAt: 2027-01-01T07:45:08Z
+collectedAt: 2027-01-02T07:18:24Z
 loc:
   TypeScript:
     code: 94310
